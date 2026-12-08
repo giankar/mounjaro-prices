@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "https://monj.co.uk/mounjaro-price-list-non-discounted-uk/",
-    "last_scraped": "2026-12-07T06:00:30+04:00",
+    "last_scraped": "2026-12-08T06:00:31+04:00",
     "total_pharmacies": 86
   },
   "pharmacies": [
@@ -37,7 +37,7 @@
       "gphc": "1091675",
       "additional_support": false,
       "subscription": false,
-      "discounts": "[£40 Off First Orders \\| Free Collection Available](https://monj.co.uk/asda-online-doctor-discount-codes/)"
+      "discounts": "[£40 Off First Orders | Free Collection Available](https://monj.co.uk/asda-online-doctor-discount-codes/)"
     },
     {
       "pharmacy_name": "Ashcroft Pharmacy",
@@ -54,7 +54,7 @@
       "gphc": "9012896",
       "additional_support": false,
       "subscription": false,
-      "discounts": "[£20 Off First Orders \\| £17 Off Return](https://monj.co.uk/ashcroft-pharmacy-discount-codes/)"
+      "discounts": "[£20 Off First Orders | £17 Off Return](https://monj.co.uk/ashcroft-pharmacy-discount-codes/)"
     },
     {
       "pharmacy_name": "AYP Healthcare",
@@ -156,7 +156,7 @@
       "gphc": "1033781",
       "additional_support": false,
       "subscription": false,
-      "discounts": "[£20 Off 1st Orders \\| £10 Off Return Orders](https://monj.co.uk/click2pharmacy-discount-codes/)"
+      "discounts": "[£20 Off 1st Orders | £10 Off Return Orders](https://monj.co.uk/click2pharmacy-discount-codes/)"
     },
     {
       "pharmacy_name": "Cloud Pharmacy",
@@ -207,7 +207,7 @@
       "gphc": "9012401",
       "additional_support": false,
       "subscription": true,
-      "discounts": "[£26 off 2.5mg \\| 25% Off Other Doses](https://monj.co.uk/curely-discount-codes/)"
+      "discounts": "[£26 off 2.5mg | 25% Off Other Doses](https://monj.co.uk/curely-discount-codes/)"
     },
     {
       "pharmacy_name": "Cuva Health",
@@ -292,7 +292,7 @@
       "gphc": "9012167",
       "additional_support": true,
       "subscription": true,
-      "discounts": "[Up to £51 off 1st Orders \\| Free Delivery](https://monj.co.uk/e-surgery-discount-codes-and-latest-savings-2026/)"
+      "discounts": "[Up to £51 off 1st Orders | Free Delivery](https://monj.co.uk/e-surgery-discount-codes-and-latest-savings-2026/)"
     },
     {
       "pharmacy_name": "Envigore",
@@ -411,7 +411,7 @@
       "gphc": "9013006",
       "additional_support": false,
       "subscription": false,
-      "discounts": "[Up to £60 Off 1st Orders \\| £30 Off Return](https://monj.co.uk/genmeds-discounts-codes-savings/)"
+      "discounts": "[Up to £60 Off 1st Orders | £30 Off Return](https://monj.co.uk/genmeds-discounts-codes-savings/)"
     },
     {
       "pharmacy_name": "Get A Drip",
@@ -496,7 +496,7 @@
       "gphc": "9012957",
       "additional_support": false,
       "subscription": false,
-      "discounts": "[£40 Off 1st Orders \\| £20 Off Return](https://monj.co.uk/heba-discount-code/)"
+      "discounts": "[£40 Off 1st Orders | £20 Off Return](https://monj.co.uk/heba-discount-code/)"
     },
     {
       "pharmacy_name": "Hers UK",
@@ -717,7 +717,7 @@
       "gphc": "9011921",
       "additional_support": false,
       "subscription": false,
-      "discounts": "[10% Off First Orders \\| 5% Off Return](https://monj.co.uk/medino-discounts-and-codes/)"
+      "discounts": "[10% Off First Orders | 5% Off Return](https://monj.co.uk/medino-discounts-and-codes/)"
     },
     {
       "pharmacy_name": "Medy",
@@ -904,7 +904,7 @@
       "gphc": "9013104",
       "additional_support": true,
       "subscription": false,
-      "discounts": "[£40 Off 1st Orders \\| £20 Off Return](https://monj.co.uk/oushk-discounts-codes/)"
+      "discounts": "[£40 Off 1st Orders | £20 Off Return](https://monj.co.uk/oushk-discounts-codes/)"
     },
     {
       "pharmacy_name": "Oxford Online Pharmacy",
@@ -921,7 +921,7 @@
       "gphc": "9012796",
       "additional_support": false,
       "subscription": false,
-      "discounts": "[£30 Off New Customers \\| £20 off Existing](https://monj.co.uk/oxford-online-pharmacy-discounts-codes/)"
+      "discounts": "[£30 Off New Customers | £20 off Existing](https://monj.co.uk/oxford-online-pharmacy-discounts-codes/)"
     },
     {
       "pharmacy_name": "Pharmacy + Me",
@@ -1006,7 +1006,7 @@
       "gphc": "9012030",
       "additional_support": true,
       "subscription": false,
-      "discounts": "[£40 Off 1st Orders \\| £20 Off Return](https://monj.co.uk/pharmica-discount-codes-savings-offers/)"
+      "discounts": "[£40 Off 1st Orders | £20 Off Return](https://monj.co.uk/pharmica-discount-codes-savings-offers/)"
     },
     {
       "pharmacy_name": "Pharmulous",
@@ -1142,7 +1142,7 @@
       "gphc": "9012790",
       "additional_support": false,
       "subscription": true,
-      "discounts": "[£40 Off 1st Orders \\| £25 Off Return](https://monj.co.uk/skin-and-shape-discount-codes/)"
+      "discounts": "[£40 Off 1st Orders | £25 Off Return](https://monj.co.uk/skin-and-shape-discount-codes/)"
     },
     {
       "pharmacy_name": "Slimming Direct",
@@ -1244,7 +1244,7 @@
       "gphc": "9012840",
       "additional_support": false,
       "subscription": false,
-      "discounts": "[£50 Off First Orders \\| £20 Off Return](https://monj.co.uk/swift-medi-discounts-codes/)"
+      "discounts": "[£50 Off First Orders | £20 Off Return](https://monj.co.uk/swift-medi-discounts-codes/)"
     },
     {
       "pharmacy_name": "The Care Pharmacy",
@@ -1278,7 +1278,7 @@
       "gphc": "9012915",
       "additional_support": true,
       "subscription": true,
-      "discounts": "[£40 Off 1st Orders \\| £10 Off Returns](https://monj.co.uk/the-family-chemist-discount-codes-and-savings-vouchers/)"
+      "discounts": "[£40 Off 1st Orders | £10 Off Returns](https://monj.co.uk/the-family-chemist-discount-codes-and-savings-vouchers/)"
     },
     {
       "pharmacy_name": "The Independent Pharmacy",
@@ -1363,7 +1363,7 @@
       "gphc": "9012710",
       "additional_support": true,
       "subscription": true,
-      "discounts": "[£30 Off Your First 3 Orders \\| Save £90](https://monj.co.uk/trim-discount-codes/)"
+      "discounts": "[£30 Off Your First 3 Orders | Save £90](https://monj.co.uk/trim-discount-codes/)"
     },
     {
       "pharmacy_name": "Voy",
@@ -1414,7 +1414,7 @@
       "gphc": "9012132",
       "additional_support": true,
       "subscription": false,
-      "discounts": "[£45 Off First Order \\| Free Delivery](https://monj.co.uk/weprescribe-discount-codes-and-offers/)"
+      "discounts": "[£45 Off First Order | Free Delivery](https://monj.co.uk/weprescribe-discount-codes-and-offers/)"
     },
     {
       "pharmacy_name": "XO",
@@ -1465,7 +1465,7 @@
       "gphc": "9012701",
       "additional_support": false,
       "subscription": false,
-      "discounts": "[£45 Off First Order \\| £10 Off Return Orders](https://monj.co.uk/zava-discount-codes/)"
+      "discounts": "[£45 Off First Order | £10 Off Return Orders](https://monj.co.uk/zava-discount-codes/)"
     }
   ]
 }
