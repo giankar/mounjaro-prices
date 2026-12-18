@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "https://monj.co.uk/mounjaro-price-list-non-discounted-uk/",
-    "last_scraped": "2026-12-17T06:03:03+04:00",
+    "last_scraped": "2026-12-18T06:02:20+04:00",
     "total_pharmacies": 87
   },
   "pharmacies": [
@@ -292,7 +292,7 @@
       "gphc": "9012167",
       "additional_support": true,
       "subscription": true,
-      "discounts": "[Up to £51 off 1st Orders \\| Free Delivery](https://monj.co.uk/e-surgery-discount-codes-and-latest-savings-2026/)"
+      "discounts": "[Up to £56 off 1st Orders \\| Free Delivery](https://monj.co.uk/e-surgery-discount-codes-and-latest-savings-2026/)"
     },
     {
       "pharmacy_name": "Envigore",
@@ -938,7 +938,7 @@
       "gphc": "9012796",
       "additional_support": false,
       "subscription": false,
-      "discounts": "[£20 off for new customers (£80 min spend)](https://monj.co.uk/oxford-online-pharmacy-discounts-codes/)"
+      "discounts": "[£40 off for new customers (£70 min spend)](https://monj.co.uk/oxford-online-pharmacy-discounts-codes/)"
     },
     {
       "pharmacy_name": "Pharmacy + Me",
