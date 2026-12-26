@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "https://monj.co.uk/mounjaro-price-list-non-discounted-uk/",
-    "last_scraped": "2026-12-25T06:00:33+04:00",
+    "last_scraped": "2026-12-26T06:00:30+04:00",
     "total_pharmacies": 87
   },
   "pharmacies": [
@@ -699,7 +699,7 @@
       "trustpilot": 4.6,
       "gphc": "1116946",
       "additional_support": false,
-      "subscription": true,
+      "subscription": false,
       "discounts": "[Medicine Marketplace](https://monj.co.uk/discount-offers/medicine-marketplace/)"
     },
     {
