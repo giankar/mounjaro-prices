@@ -1,8 +1,9 @@
 {
   "meta": {
     "source": "https://monj.co.uk/mounjaro-price-list-non-discounted-uk/",
-    "last_scraped": "2026-12-28T06:03:24+04:00",
-    "total_pharmacies": 87
+    "last_scraped": "2026-12-31T06:00:49+04:00",
+    "total_pharmacies": 87,
+    "metadata_note": "Prices, links, Trustpilot, GPhC, and subscription/support flags parsed from the live Monj standard-price table. Discount text is not displayed in that table; 86 values were carried forward from the 2026-12-30 snapshot (which attributes them to 2026-12-28), and any other discounts are null. Discounts were not verified today."
   },
   "pharmacies": [
     {
@@ -87,7 +88,7 @@
         "12.5mg": 309.0,
         "15mg": 319.0
       },
-      "trustpilot": 4.6,
+      "trustpilot": 4.7,
       "subscription": true
     },
     {
@@ -172,7 +173,7 @@
         "12.5mg": 279.28,
         "15mg": 302.28
       },
-      "trustpilot": 4.6,
+      "trustpilot": 4.7,
       "subscription": false
     },
     {
@@ -206,7 +207,7 @@
         "12.5mg": 289.0,
         "15mg": 305.0
       },
-      "trustpilot": 4.5,
+      "trustpilot": 4.4,
       "subscription": true
     },
     {
@@ -257,7 +258,7 @@
         "12.5mg": 245.03,
         "15mg": 275.05
       },
-      "trustpilot": 4.6,
+      "trustpilot": 4.4,
       "subscription": false
     },
     {
@@ -325,7 +326,7 @@
         "12.5mg": 277.0,
         "15mg": 294.0
       },
-      "trustpilot": 4.5,
+      "trustpilot": 3.9,
       "subscription": true
     },
     {
@@ -342,7 +343,7 @@
         "12.5mg": 279.0,
         "15mg": 299.0
       },
-      "trustpilot": 4.4,
+      "trustpilot": 4.5,
       "subscription": false
     },
     {
@@ -353,7 +354,7 @@
       "discounts": "5% Off First Orders",
       "prices": {
         "2.5mg": 133.99,
-        "5mg": 169.49,
+        "5mg": 187.99,
         "7.5mg": 250.99,
         "10mg": 272.99,
         "12.5mg": 301.99,
@@ -376,7 +377,7 @@
         "12.5mg": 246.0,
         "15mg": 265.0
       },
-      "trustpilot": 4.8,
+      "trustpilot": 4.7,
       "subscription": false
     },
     {
@@ -393,7 +394,7 @@
         "12.5mg": 221.0,
         "15mg": 237.0
       },
-      "trustpilot": 4.3,
+      "trustpilot": 4.0,
       "subscription": false
     },
     {
@@ -410,7 +411,7 @@
         "12.5mg": 304.98,
         "15mg": 314.98
       },
-      "trustpilot": 4.7,
+      "trustpilot": 4.6,
       "subscription": false
     },
     {
@@ -427,7 +428,7 @@
         "12.5mg": 279.0,
         "15mg": 299.0
       },
-      "trustpilot": 3.4,
+      "trustpilot": 3.3,
       "subscription": true
     },
     {
@@ -444,7 +445,7 @@
         "12.5mg": 247.98,
         "15mg": 269.0
       },
-      "trustpilot": 4.8,
+      "trustpilot": 4.5,
       "subscription": true
     },
     {
@@ -479,7 +480,7 @@
         "15mg": 324.44
       },
       "trustpilot": 4.7,
-      "subscription": false
+      "subscription": true
     },
     {
       "pharmacy_name": "Heba",
@@ -512,7 +513,7 @@
         "12.5mg": 319.0,
         "15mg": 329.0
       },
-      "trustpilot": 4.8,
+      "trustpilot": 4.9,
       "subscription": true
     },
     {
@@ -614,14 +615,14 @@
         "12.5mg": 268.0,
         "15mg": 284.0
       },
-      "trustpilot": 4.0,
+      "trustpilot": 4.1,
       "subscription": false
     },
     {
       "pharmacy_name": "Lovely Meds",
       "pharmacy_url": "https://monj.co.uk/lovely-meds-discount-codes/",
-      "gphc": null,
-      "additional_support": null,
+      "gphc": "9012851",
+      "additional_support": false,
       "discounts": null,
       "prices": {
         "2.5mg": 128.0,
@@ -687,7 +688,7 @@
     },
     {
       "pharmacy_name": "Medicine Marketplace",
-      "pharmacy_url": "https://monj.co.uk/medicine-marketplace-discount-codes/",
+      "pharmacy_url": "https://monj.co.uk/discount-offers/medicine-marketplace/",
       "gphc": "1116946",
       "additional_support": false,
       "discounts": "£10 Off First Orders",
@@ -733,7 +734,7 @@
         "12.5mg": 299.99,
         "15mg": 319.99
       },
-      "trustpilot": 4.9,
+      "trustpilot": 4.8,
       "subscription": false
     },
     {
@@ -750,7 +751,7 @@
         "12.5mg": 245.99,
         "15mg": 265.99
       },
-      "trustpilot": 4.3,
+      "trustpilot": 4.4,
       "subscription": true
     },
     {
@@ -767,7 +768,7 @@
         "12.5mg": 289.0,
         "15mg": 309.0
       },
-      "trustpilot": 4.6,
+      "trustpilot": 4.7,
       "subscription": false
     },
     {
@@ -801,7 +802,7 @@
         "12.5mg": 279.0,
         "15mg": 299.0
       },
-      "trustpilot": 4.5,
+      "trustpilot": 4.6,
       "subscription": false
     },
     {
@@ -818,13 +819,13 @@
         "12.5mg": 297.0,
         "15mg": 322.0
       },
-      "trustpilot": 4.0,
+      "trustpilot": 3.7,
       "subscription": false
     },
     {
       "pharmacy_name": "Next Script",
       "pharmacy_url": "https://monj.co.uk/next-script-pharmacy-discount-codes/",
-      "gphc": "9012568",
+      "gphc": "9013323",
       "additional_support": true,
       "discounts": "See discount details",
       "prices": {
@@ -835,7 +836,7 @@
         "12.5mg": 266.0,
         "15mg": 286.0
       },
-      "trustpilot": 4.7,
+      "trustpilot": 4.6,
       "subscription": false
     },
     {
@@ -852,7 +853,7 @@
         "12.5mg": 276.0,
         "15mg": 296.0
       },
-      "trustpilot": 4.3,
+      "trustpilot": 4.7,
       "subscription": false
     },
     {
@@ -869,7 +870,7 @@
         "12.5mg": 239.98,
         "15mg": 259.98
       },
-      "trustpilot": 4.8,
+      "trustpilot": 4.9,
       "subscription": false
     },
     {
@@ -920,7 +921,7 @@
         "12.5mg": 290.0,
         "15mg": 310.0
       },
-      "trustpilot": 4.6,
+      "trustpilot": 4.5,
       "subscription": false
     },
     {
@@ -1039,7 +1040,7 @@
         "12.5mg": 264.98,
         "15mg": 279.98
       },
-      "trustpilot": 4.7,
+      "trustpilot": 4.8,
       "subscription": false
     },
     {
@@ -1107,7 +1108,7 @@
         "12.5mg": 304.98,
         "15mg": 317.99
       },
-      "trustpilot": 3.6,
+      "trustpilot": 3.7,
       "subscription": false
     },
     {
@@ -1209,7 +1210,7 @@
         "12.5mg": 263.98,
         "15mg": 283.98
       },
-      "trustpilot": 4.7,
+      "trustpilot": 4.8,
       "subscription": false
     },
     {
@@ -1260,7 +1261,7 @@
         "12.5mg": 293.5,
         "15mg": 312.99
       },
-      "trustpilot": 4.6,
+      "trustpilot": 4.7,
       "subscription": false
     },
     {
@@ -1311,7 +1312,7 @@
         "12.5mg": 304.99,
         "15mg": 329.99
       },
-      "trustpilot": 4.8,
+      "trustpilot": 4.7,
       "subscription": false
     },
     {
@@ -1328,7 +1329,7 @@
         "12.5mg": 280.0,
         "15mg": 300.0
       },
-      "trustpilot": 4.4,
+      "trustpilot": 4.5,
       "subscription": false
     },
     {
@@ -1470,7 +1471,7 @@
     {
       "pharmacy_name": "Zava",
       "pharmacy_url": "https://monj.co.uk/zava-discount-codes/",
-      "gphc": "9012701",
+      "gphc": "9011147",
       "additional_support": false,
       "discounts": "£45 Off First Order | £10 Off Return Orders",
       "prices": {
