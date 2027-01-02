@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "https://monj.co.uk/mounjaro-price-list-non-discounted-uk/",
-    "last_scraped": "2027-01-01T06:00:48+04:00",
+    "last_scraped": "2027-01-02T06:00:43+04:00",
     "total_pharmacies": 88,
     "metadata_note": "Parsed from the live Monj standard-price table as rendered by the fetch. Discounts are null because the standard-price table does not publish offer text; null does not indicate that no discount is available."
   },
@@ -251,12 +251,12 @@
       "additional_support": false,
       "discounts": null,
       "prices": {
-        "2.5mg": 131.36,
-        "5mg": 153.04,
-        "7.5mg": 208.54,
-        "10mg": 230.03,
-        "12.5mg": 245.03,
-        "15mg": 275.05
+        "2.5mg": 126.36,
+        "5mg": 148.04,
+        "7.5mg": 203.54,
+        "10mg": 225.03,
+        "12.5mg": 240.03,
+        "15mg": 270.05
       },
       "trustpilot": 4.4,
       "subscription": false
